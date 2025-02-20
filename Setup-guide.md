@@ -140,3 +140,17 @@ Or via slash commands:
 - `/rgalias disable MRTNote`
 
 ***After using the `/rgalias enable/disable` commands, you need to reload the interface for the changes to take effect.***
+
+## WeakAuras
+Names are changed only if they were formatted with %unit format options or returned by WA_ClassColorName custom code function
+Enable/disable it through the settings window:
+`/rgalias opt`
+
+Green means the setting is enabled, red means it is disabled.
+
+Or via slash commands:
+
+- `/rgalias enable WeakAuras`
+- `/rgalias disable WeakAuras`
+
+***After using the `/rgalias enable/disable` commands, you need to reload the interface for the changes to take effect.***
