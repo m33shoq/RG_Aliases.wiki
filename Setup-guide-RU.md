@@ -161,8 +161,6 @@
 
 Зеленый цвет означает что настройка включена, красный что настройка выключена
 
-![image](https://github.com/user-attachments/assets/bbc0c798-ea8d-4484-9eb6-0211d8259a37)
-
 Или через слэш команды:
 
 - `/rgalias enable WeakAuras`
