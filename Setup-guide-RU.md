@@ -152,3 +152,19 @@
 - `/rgalias disable MRTNote`
 
 ***После использования команд `/rgalias enable/disable` нужно перезапустить интерфейс что бы изменения вступили в силу.***
+
+## WeakAuras(опции форматирования %unit и функция пользовательского кода WA_ClassColorName)
+
+Включить/выключить можно через окно настроек 
+`/rgalias opt`
+
+Зеленый цвет означает что настройка включена, красный что настройка выключена
+
+![image](https://github.com/user-attachments/assets/bbc0c798-ea8d-4484-9eb6-0211d8259a37)
+
+Или через слэш команды:
+
+- `/rgalias enable WeakAuras`
+- `/rgalias disable WeakAuras`
+
+***После использования команд `/rgalias enable/disable` нужно перезапустить интерфейс что бы изменения вступили в силу.***
