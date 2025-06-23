@@ -39,7 +39,7 @@ When creating a new profile in SUF, tags will only appear after `/reload`.
 
 ## Cell
 Enable/disable it through the settings window:
-`/rgalias opt`
+`/rgalias`
 
 Green means the setting is enabled, red means it is disabled.
 
@@ -54,7 +54,7 @@ Or via slash commands:
 
 ## Blizzard Raid Frames
 Enable/disable it through the settings window:
-`/rgalias opt`
+`/rgalias`
 
 Green means the setting is enabled, red means it is disabled.
 
@@ -71,7 +71,7 @@ Or via slash commands:
 **This only works if the KHM name modification on frames is enabled. In other cases, use the Blizzard raid frames settings.**
 
 Enable/disable it through the settings window:
-`/rgalias opt`
+`/rgalias`
 
 Green means the setting is enabled, red means it is disabled.
 
@@ -98,7 +98,7 @@ If you set up the indicator correctly, names will work fine even when the addon 
 
 ## ShestakUI (probably only raid frames...) ¯\\_(ツ)_/¯
 Enable/disable it through the settings window:
-`/rgalias opt`
+`/rgalias`
 
 Green means the setting is enabled, red means it is disabled.
 
@@ -113,7 +113,7 @@ Or via slash commands:
 
 ## MRT Raid Cooldowns
 Enable/disable it through the settings window:
-`/rgalias opt`
+`/rgalias`
 
 Green means the setting is enabled, red means it is disabled.
 
@@ -128,7 +128,7 @@ Or via slash commands:
 
 ## MRT Note (visual only, does not affect the `/rt` window)
 Enable/disable it through the settings window:
-`/rgalias opt`
+`/rgalias`
 
 Green means the setting is enabled, red means it is disabled.
 
@@ -144,7 +144,7 @@ Or via slash commands:
 ## WeakAuras
 Names are changed only if they were formatted with `%unit` format options or returned by `WA_ClassColorName` custom code function
 Enable/disable it through the settings window:
-`/rgalias opt`
+`/rgalias`
 
 Green means the setting is enabled, red means it is disabled.
 
@@ -152,5 +152,21 @@ Or via slash commands:
 
 - `/rgalias enable WeakAuras`
 - `/rgalias disable WeakAuras`
+
+***After using the `/rgalias enable/disable` commands, you need to reload the interface for the changes to take effect.***
+
+## RaidFrameSettings
+
+Enable/disable it through the settings window:
+`/rgalias`
+
+Green means the setting is enabled, red means it is disabled.
+
+Or via slash commands:
+
+- `/rgalias enable RFS`
+- `/rgalias disable RFS`
+
+Disabling RakGamingAliases won't disable aliases on RaidFrameSettings. To disabled aliases disable option for RaidFrameSettings in the RakGamingAliases first.
 
 ***After using the `/rgalias enable/disable` commands, you need to reload the interface for the changes to take effect.***
