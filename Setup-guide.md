@@ -171,6 +171,23 @@ Disabling RakGamingAliases won't disable aliases on RaidFrameSettings. To disabl
 
 ***After using the `/rgalias enable/disable` commands, you need to reload the interface for the changes to take effect.***
 
+## Unhalted Unit Frames
+For Unhalted Unit Frames, Rak Gaming Aliases adds new tags that need to be manually configured in the Unhalted Unit Frames settings.
+
+If you disable Rak Gaming Aliases, you will need to revert to the old tags; otherwise, your frames will display text like `[RGNickName]`.
+
+In Unhalted Unit Frames, you need to set the new tags where you want to see aliases instead of regular names.
+
+1. Go to Unhalted Unit Frames (`/uuf`) -> Select desired unit (Player/Target/Target of Target/Focus/Focus Target).
+2. Find the Tags tab below and choose the tag that will be used for the alias.
+3. Replace the old tag with the [RGNickName].
+
+Example:
+
+<img width="916" height="620" alt="image" src="https://github.com/user-attachments/assets/ee0f7de6-c81a-41c1-9edb-75ebda27eea4" />
+
+Repeat for all frames that need to be changed.
+
 ## Danders Frames
 
 Enable/disable it through the settings window:
