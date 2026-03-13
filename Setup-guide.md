@@ -170,3 +170,17 @@ Or via slash commands:
 Disabling RakGamingAliases won't disable aliases on RaidFrameSettings. To disabled aliases disable option for RaidFrameSettings in the RakGamingAliases first.
 
 ***After using the `/rgalias enable/disable` commands, you need to reload the interface for the changes to take effect.***
+
+## Danders Frames
+
+Enable/disable it through the settings window:
+`/rgalias`
+
+Green means the setting is enabled, red means it is disabled.
+
+Or via slash commands:
+
+- `/rgalias enable dandersframes`
+- `/rgalias disable dandersframes`
+
+***After using the `/rgalias enable/disable` commands, you need to reload the interface for the changes to take effect.***
