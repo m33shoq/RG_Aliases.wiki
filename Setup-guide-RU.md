@@ -14,6 +14,7 @@
 В основном нужно заменить "name" на "nameRG", например `[name:short]` -> `[nameRG:short]`
 
 Пример:
+
 ![image](https://github.com/user-attachments/assets/a4090345-1364-4d73-ab41-206c3452cde6)
 
 Повторить для всех фреймов, которые нужно изменить.
@@ -184,6 +185,25 @@
 Отключение RakGamingAliases не отключит замену ников на фреймах RaidFrameSettings. Для того что-бы убрать замену ников выключите модуль RaidFrameSettings в RakGamingAliases.
 
 ***После использования команд `/rgalias enable/disable` нужно перезапустить интерфейс что бы изменения вступили в силу.***
+
+## Unhalted Unit Frames
+Для Unhalted Unit Frames Rak Gaming Aliases добавляет новые тэги которые нужно вручную выставить в настройках Unhalted Unit Frames
+
+*Тэги для Unhalted Unit Frames добавляются пока включен Rak Gaming Aliases, вне зависимости от его настроек*
+
+Если вы выключите Rak Gaming Aliases то вам нужно будет вернуть старые тэги, иначе на ваших фреймах будут просто надписи типа `[RGNickName]`
+
+В Unhalted Unit Frames нужно выставить новые тэги там где хотите видеть псевдонимы вместо ников.
+
+1. Заходим в Unhalted Unit Frames (`/uuf`)-> Выбираем нужного юнита (Player/Target/Target of Target/Focus/Focus Target).
+2. Ниже находим вкладку Tags и выбираем таг который будет использоваться для имени.
+3. Заменяем старый тэг на [RGNickName].
+
+Пример:
+
+<img width="916" height="620" alt="image" src="https://github.com/user-attachments/assets/ee0f7de6-c81a-41c1-9edb-75ebda27eea4" />
+
+Повторить для всех фреймов, которые нужно изменить.
 
 ## Danders Frames
 
